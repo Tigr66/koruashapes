@@ -1,0 +1,17 @@
+.program-card { min-width: 0; }
+.program-image { display: block; position: relative; aspect-ratio: 4 / 4.8; overflow: hidden; background: #dce3e2; color: white; }
+.program-image::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.22)); pointer-events: none; }
+.program-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.program-card:hover .program-image img { transform: scale(1.045); }
+.program-number { position: absolute; top: 15px; left: 16px; z-index: 1; font-size: 9px; letter-spacing: .12em; }
+.program-arrow { position: absolute; z-index: 1; right: 15px; bottom: 15px; display: grid; width: 37px; height: 37px; place-items: center; background: var(--yellow); color: var(--ink); font-size: 15px; transition: transform .2s ease; }
+.program-card:hover .program-arrow { transform: rotate(45deg); }
+.program-meta { padding-top: 15px; }
+.program-meta-top, .program-meta-bottom { display: flex; justify-content: space-between; gap: 14px; }
+.program-meta-top { color: var(--muted); font-size: 9px; letter-spacing: .06em; text-transform: uppercase; }
+.program-name { display: block; margin: 9px 0 12px; font: 600 29px/.95 var(--display); text-transform: uppercase; }
+.program-name span { color: #888; font: 400 13px var(--body); transition: color .2s ease; }
+.program-card:hover .program-name span { color: var(--ink); }
+.program-meta-bottom { padding-top: 11px; border-top: 1px solid var(--line); color: #686d68; font-size: 9px; line-height: 1.7; }
+.program-meta-bottom strong { align-self: flex-start; color: var(--ink); font-size: 10px; white-space: nowrap; }
+@media (max-width: 540px) { .program-image { aspect-ratio: 4 / 4.4; } .program-name { font-size: 26px; } }

@@ -1,0 +1,40 @@
+.announcement-bar { min-height: 31px; padding: 0 5vw; display: flex; align-items: center; justify-content: space-between; gap: 18px; background: var(--ink); color: rgba(255,255,255,.78); font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
+.announcement-bar > span:first-child { color: var(--yellow); font-weight: 700; }
+.announcement-bar a { color: var(--white); transition: color .2s ease; }
+.announcement-bar a:hover { color: var(--yellow); }
+.site-header { height: 76px; display: grid; grid-template-columns: 220px 1fr 185px; align-items: center; gap: 28px; padding: 0 var(--page-gutter); background: var(--paper); position: relative; z-index: 30; border-bottom: 1px solid rgba(17,18,17,.08); }
+.brand { display: inline-flex; align-items: center; gap: 9px; width: fit-content; }
+.brand-mark { display: grid; width: 30px; height: 30px; place-items: center; background: var(--yellow); color: var(--ink); font: 800 21px/1 var(--display); }
+.brand-name { display: grid; font: 800 15px/.82 var(--display); letter-spacing: .045em; }
+.brand-name span { font-size: 10px; letter-spacing: .19em; margin-top: 4px; }
+.desktop-nav { display: flex; align-items: center; justify-content: center; gap: clamp(14px, 2vw, 31px); }
+.desktop-nav a { position: relative; color: #585c57; font-size: 11px; white-space: nowrap; transition: color .2s ease; }
+.desktop-nav a::after { content: ""; height: 2px; position: absolute; left: 0; right: 100%; bottom: -8px; background: var(--yellow); transition: right .25s ease; }
+.desktop-nav a:hover, .desktop-nav a.active { color: var(--ink); }
+.desktop-nav a:hover::after, .desktop-nav a.active::after { right: 0; }
+.header-book { height: 42px; padding: 0 16px; background: var(--yellow); display: inline-flex; justify-content: space-between; align-items: center; gap: 15px; font-size: 11px; font-weight: 700; transition: background .2s ease, transform .2s ease; }
+.header-book:hover { background: #ffdf34; transform: translateY(-2px); }
+.menu-toggle { display: none; width: 44px; height: 44px; border: 0; padding: 13px 10px; background: transparent; }
+.menu-toggle span { height: 2px; display: block; background: var(--ink); transition: transform .2s ease; }
+.menu-toggle span + span { margin-top: 6px; width: 65%; margin-left: auto; }
+.menu-toggle.is-open span:first-child { transform: translateY(4px) rotate(45deg); }
+.menu-toggle.is-open span + span { width: 100%; transform: translateY(-4px) rotate(-45deg); }
+.mobile-menu { display: none; }
+
+@media (max-width: 1100px) { .site-header { grid-template-columns: 175px 1fr 155px; gap: 16px; } .desktop-nav { gap: 13px; } .desktop-nav a { font-size: 10px; } }
+@media (max-width: 880px) {
+    .announcement-bar { justify-content: center; text-align: center; }
+    .announcement-bar > span:nth-child(2) { display: none; }
+    .site-header { height: 68px; grid-template-columns: 1fr auto auto; gap: 12px; }
+    .desktop-nav { display: none; }
+    .header-book { height: 39px; }
+    .menu-toggle { display: block; }
+    .mobile-menu { display: flex; position: absolute; z-index: 29; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--ink); color: var(--white); padding: 28px var(--page-gutter) 34px; visibility: hidden; opacity: 0; transform: translateY(-10px); transition: opacity .25s ease, transform .25s ease, visibility .25s; }
+    .mobile-menu.is-open { visibility: visible; opacity: 1; transform: translateY(0); }
+    .mobile-menu-label { color: var(--yellow); font-size: 9px; letter-spacing: .17em; margin: 0 0 18px; }
+    .mobile-menu > a:not(.mobile-contact) { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.17); font: 600 29px/1 var(--display); opacity: 0; transform: translateY(8px); transition: opacity .25s ease, transform .25s ease; }
+    .mobile-menu.is-open > a:not(.mobile-contact) { opacity: 1; transform: translateY(0); }
+    .mobile-menu > a span { color: var(--yellow); font: 400 16px var(--body); }
+    .mobile-contact { margin-top: 24px; color: var(--yellow); font-size: 12px; }
+}
+@media (max-width: 480px) { .announcement-bar { min-height: 28px; font-size: 8px; } .site-header { padding: 0 18px; } .brand-name { font-size: 13px; } .brand-name span { font-size: 9px; } .header-book { padding: 0 10px; font-size: 10px; } .menu-toggle { width: 37px; padding-left: 8px; padding-right: 8px; } }

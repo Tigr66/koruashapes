@@ -1,0 +1,13 @@
+:root {
+    --ink: #111211;
+    --ink-soft: #252724;
+    --paper: #f5f5ef;
+    --white: #fff;
+    --yellow: #f4d21f;
+    --blue: #c8e2e7;
+    --muted: #777b77;
+    --line: #d9dbd5;
+    --display: "Barlow Condensed", Impact, sans-serif;
+    --body: "DM Sans", Arial, sans-serif;
+    --page-gutter: clamp(22px, 5vw, 82px);
+}

@@ -1,0 +1,5 @@
+.page-intro { max-width: 680px; padding: 76px 0 44px; }
+.page-intro .eyebrow { color: #747971; }
+.page-intro h1 { margin: 22px 0; font: 600 clamp(70px, 10vw, 128px)/.75 var(--display); text-transform: uppercase; }
+.page-intro h1 i { color: #858c83; font-style: normal; }
+.page-intro > p { max-width: 420px; color: #656a63; font-size: 12px; line-height: 1.8; }

@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--paper);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
+}
+
+body { background: var(--paper); }
+::selection { color: var(--ink); background: var(--yellow); }
+:focus-visible { outline: 2px solid var(--yellow); outline-offset: 4px; }
